@@ -13,7 +13,7 @@ Research Interests
 - UAV LiDAR and Geospatial Applications
 - Climate Change and Environmental Assessment
 
-Technical Skills
+Technical Skills:
 QGIS · ArcGIS Pro · Google Earth Engine · CloudCompare · Python (developing)
 
 Research Projects
